@@ -1,3 +1,7 @@
+﻿# vue-test-project-invoice-management
+
+> Originally: **vue_test_project**
+
 ## Project setup
 
 ```
@@ -9,3 +13,4 @@ yarn install
 ```
 yarn run serve
 ```
+
